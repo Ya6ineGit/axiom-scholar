@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #fafbfd;
+    color: #0b1324;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background-color: rgba(2, 132, 199, 0.16);
+    color: #0b1324;
+  }
+}
+
+.academic-grid-bg {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.14) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.hero-gradient {
+  background:
+    radial-gradient(ellipse 80% 55% at 50% -10%, rgba(56, 189, 248, 0.16), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 85% 20%, rgba(2, 132, 199, 0.12), transparent 60%),
+    linear-gradient(180deg, #060b16 0%, #0b1324 58%, #101b33 100%);
+}

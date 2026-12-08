@@ -1,0 +1,22 @@
+# ==============================================================================
+# Cloudflare Tunnel (cloudflared) Named Tunnel Configuration Template
+# ==============================================================================
+# 1. Copy this file to: C:\Users\<YOUR_USER>\.cloudflared\config.yml
+#    (or deploy\cloudflared-config.yml locally — never commit real tunnel IDs).
+# 2. Replace <TUNNEL_UUID>, <YOUR_USER>, and <YOUR_DOMAIN> with your values.
+# 3. Run: cloudflared tunnel run axiom-scholar
+
+tunnel: <TUNNEL_UUID>
+credentials-file: C:\Users\<YOUR_USER>\.cloudflared\<TUNNEL_UUID>.json
+
+ingress:
+  # Public hostname routed exclusively to the production Next.js server
+  - hostname: scholar.<YOUR_DOMAIN>
+    service: http://127.0.0.1:3000
+    originRequest:
+      noTLSVerify: false
+      connectTimeout: 10s
+      httpHostHeader: scholar.<YOUR_DOMAIN>
+
+  # Catch-all rule required by cloudflared (returns 404 for unmatched hosts)
+  - service: http_status:404
