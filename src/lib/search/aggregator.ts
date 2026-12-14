@@ -18,6 +18,7 @@ import { searchCore, SourceNotConfiguredError } from "@/lib/sources/core";
 import { searchCrossref } from "@/lib/sources/crossref";
 import { searchDoaj } from "@/lib/sources/doaj";
 import { searchEuropePmc } from "@/lib/sources/europepmc";
+import { searchLaghouat } from "@/lib/sources/laghouat";
 import { ACADEMIC_SOURCES, SOURCE_ORDER } from "@/lib/sources/metadata";
 import { searchOpenAlex } from "@/lib/sources/openalex";
 import { searchPubMed } from "@/lib/sources/pubmed";
@@ -39,6 +40,7 @@ const SOURCE_FETCHERS: Record<SourceId, SourceFetcher> = {
   doaj: searchDoaj,
   semanticscholar: searchSemanticScholar,
   core: searchCore,
+  laghouat: searchLaghouat,
 };
 
 function buildPoolCacheKey(input: SearchQueryInput): string {

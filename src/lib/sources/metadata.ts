@@ -136,6 +136,20 @@ export const ACADEMIC_SOURCES: Record<SourceId, AcademicSourceInfo> = {
     peerReviewPolicy:
       "Aggregates journal articles, conference proceedings, and preprints; conference/journal venues are reported without claiming unverified peer review.",
   },
+  laghouat: {
+    id: "laghouat",
+    name: "Laghouat University DSpace",
+    shortName: "Laghouat DSpace",
+    organization: "Université Amar Telidji de Laghouat",
+    description:
+      "Official institutional repository of Amar Telidji University of Laghouat indexing academic theses, dissertations, and university research.",
+    coverage: "University Theses & Research · DSpace 9",
+    homepageUrl: "https://dspace.lagh-univ.dz/",
+    apiDocsUrl: "https://dspace.lagh-univ.dz/server/api",
+    requiresKey: false,
+    peerReviewPolicy:
+      "Institutional university repository deposits (theses, dissertations, and articles); marked unverified unless corroborated by a peer-reviewed journal index.",
+  },
 };
 
 export const SOURCE_ORDER: SourceId[] = [
@@ -147,4 +161,5 @@ export const SOURCE_ORDER: SourceId[] = [
   "doaj",
   "semanticscholar",
   "core",
+  "laghouat",
 ];

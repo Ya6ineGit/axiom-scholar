@@ -16,6 +16,7 @@ const VALID_SOURCES = [
   "core",
   "doaj",
   "semanticscholar",
+  "laghouat",
 ] as const;
 
 const VALID_MODES = ["all", "title", "author", "doi", "institution"] as const;

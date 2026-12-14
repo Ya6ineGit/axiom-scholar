@@ -6,7 +6,8 @@ export type SourceId =
   | "arxiv"
   | "core"
   | "doaj"
-  | "semanticscholar";
+  | "semanticscholar"
+  | "laghouat";
 
 export type SearchMode = "all" | "title" | "author" | "doi" | "institution";
 
